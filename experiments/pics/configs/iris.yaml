@@ -1,0 +1,8 @@
+# Offline CPU installation check. Requires cached TabPFNv3 weights.
+dataset: iris
+device: cpu
+percentages: [10]
+population_size: 6
+max_iterations: 1
+full_control: true
+output: artifacts/experiments/pics_iris/data

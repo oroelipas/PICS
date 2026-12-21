@@ -1,0 +1,21 @@
+# TabPFNv3 construction and held-out evaluation. Cohort supplied by run.py.
+repeats: [0]
+folds: [0]
+sample: 0
+seeds: [0]
+percentages: [1, 2, 4, 8]
+teacher_folds: 5
+teacher_tabpfn_n_estimators: 8
+search_tabpfn_n_estimators: 2
+tabpfn_n_estimators: 8
+teacher_batch_size: 4096
+search_batch_size: 4096
+evaluation_batch_size: 4096
+preprocessing: legacy
+population_size: 20
+max_iterations: 150
+sflsde_rng: legacy
+lambda_ce: 0.1
+full_control: true
+wandb_mode: disabled
+output: artifacts/experiments/pics/data

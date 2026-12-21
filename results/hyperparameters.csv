@@ -1,0 +1,27 @@
+method,parameter,value
+PICS,Population size,20
+PICS,Generations per budget,150
+PICS,Initialization,balanced
+PICS,Mutation,Rand-to-Best/1
+PICS,Crossover,row-wise
+PICS,Initial F and CR,"Uniform [0,1)"
+PICS,Scale-factor search interval,"[0.1,1.0]"
+PICS,Self-adaptation probabilities for F and CR,0.1 each
+PICS,Golden-section and hill-climbing thresholds,"0.03,0.07"
+PICS,Golden-section and hill-climbing iterations,"8,20"
+PICS,OOF folds,5 stratified
+PICS,Teacher/student estimators,8/2
+PICS,Balanced cross-entropy weight,0.1
+Random,Sampling,Class-balanced without replacement
+Random,Seeds,5
+k-NN,Distance,Euclidean
+k-NN,Neighbors per query,Budget-sized context
+ICD,Optimizer,Adam
+ICD,Learning rate,0.01
+ICD,Batch size,128
+ICD,Gradient norm cap,10
+ICD,Max epochs,200
+ICD,Patience,20
+ICD,Optimization estimators,2
+ICD,Validation split,20% stratified
+ICD,Selection metric,Validation AUC

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the software and the associated PICS manuscript."
+title: "PICS: Portable In-Context Sets for Tabular Foundation Models"
+type: software
+license: MIT
+authors:
+  - family-names: Ipas
+    given-names: Oroel
+  - family-names: Gomez-Trenado
+    given-names: Guillermo
+  - family-names: Romero-Zaliz
+    given-names: Rocio
+  - family-names: Triguero
+    given-names: Isaac
+repository-code: "https://github.com/oroelipas/PICS"

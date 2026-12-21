@@ -1,0 +1,2130 @@
+[
+  {
+    "task_id": 363621,
+    "search_seconds": 1605.9343845713884,
+    "teacher_seconds": 25.97688158415258,
+    "fit_seconds": 6.085253901779652,
+    "first_batch_seconds": 7.690291959792376,
+    "knn_query_seconds": 1.7009074971310596,
+    "warm_batches": [
+      [
+        1,
+        0.9824643097817898
+      ],
+      [
+        32,
+        1.0119026266038418
+      ],
+      [
+        128,
+        1.017046045511961
+      ],
+      [
+        512,
+        1.0301553308963776
+      ],
+      [
+        1024,
+        1.056621354073286
+      ],
+      [
+        2048,
+        1.0893752910196781
+      ],
+      [
+        4096,
+        1.3389332629740238
+      ],
+      [
+        6144,
+        1.5895256623625755
+      ],
+      [
+        8191,
+        1.8368791341781616
+      ],
+      [
+        8192,
+        1.8368791341781616
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "45ca41a6edbdb849d9bbdf09bc05c155635883960cdc3cb6b73513f322d1ea63",
+    "inference_sha256": "571f9e1fe4daefc7c4e54ccfad3a8eaaa350288914ac428db30812d35033f5d1",
+    "knn_sha256": "356663d68e4015deaa80621c1397ddca817b2064fda372a6bfbad72eb47e4aa0",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363621/e36b0dc49e36c660/runs/591501759e715deb2f5c/result.json",
+    "search_result_sha256": "19747e91b8894e851fdcd6b07b4075c241e104a2e588e8d6e09f3f5f1661ae90"
+  },
+  {
+    "task_id": 363685,
+    "search_seconds": 1597.0365117955953,
+    "teacher_seconds": 25.62684609927237,
+    "fit_seconds": 6.281652789562941,
+    "first_batch_seconds": 7.319147635251284,
+    "knn_query_seconds": 1.6874005242832293,
+    "warm_batches": [
+      [
+        1,
+        0.9959023147821426
+      ],
+      [
+        32,
+        1.0339996926486492
+      ],
+      [
+        128,
+        1.0339996926486492
+      ],
+      [
+        512,
+        1.0435414649546146
+      ],
+      [
+        1024,
+        1.06857418268919
+      ],
+      [
+        2048,
+        1.1050982736051083
+      ],
+      [
+        4096,
+        1.3575876913964748
+      ],
+      [
+        6144,
+        1.605149745941162
+      ],
+      [
+        8191,
+        1.8607101067900658
+      ],
+      [
+        8192,
+        1.8607101067900658
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "e2bf6e10d9187fa79e71c1b76eb1527ae502d99cfe5ef1727ae720307ff33a43",
+    "inference_sha256": "bbf4c5739ab07212b6283c6f3e50a672637ac17f6f7d65087edc3f8ac7100544",
+    "knn_sha256": "dbf19633daf58cc6dc9180ce00f3c044657c8147384dafaa6a7ab26b36529ac1",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363685/0049834f1fcab5ff/runs/53bae7100b7a897eaf81/result.json",
+    "search_result_sha256": "44d2a4f12ea7940e62887b24dd4388c983c0b3e278ae093de0bf98a741817ba1"
+  },
+  {
+    "task_id": 363629,
+    "search_seconds": 1709.5356847401708,
+    "teacher_seconds": 25.824843740090728,
+    "fit_seconds": 6.292015239596367,
+    "first_batch_seconds": 7.39693509042263,
+    "knn_query_seconds": 1.7009053956511435,
+    "warm_batches": [
+      [
+        1,
+        0.9545667320489883
+      ],
+      [
+        32,
+        0.9934777282178402
+      ],
+      [
+        128,
+        0.9947484619915485
+      ],
+      [
+        512,
+        1.0048214606940746
+      ],
+      [
+        1024,
+        1.0251317098736763
+      ],
+      [
+        2048,
+        1.0584031529724598
+      ],
+      [
+        4096,
+        1.30414829403162
+      ],
+      [
+        6144,
+        1.5432755164802074
+      ],
+      [
+        8191,
+        1.781479761004448
+      ],
+      [
+        8192,
+        1.7846106626093388
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "222e4f0bf1a67c67fa086b08c00d3e8b503de689493bdadbcd7017d05d118d2a",
+    "inference_sha256": "ca66fba0be5ac9c7473aedf0a25f4d4036b6ddc03ff71b7b3f69518f914a03b1",
+    "knn_sha256": "04584d9b2a15b757fd8e4f7b3269926f5d22565f9d6f9f9091dcb2fb6143f2ff",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363629/644fb34c9122ec89/runs/5dcb29cf0a14ef1bedc2/result.json",
+    "search_result_sha256": "32f14c6b3951cafa6511e81cd3b9fb64e88645a4a8b7fa54e8316c8f6024c7d5"
+  },
+  {
+    "task_id": 363671,
+    "search_seconds": 1806.8405975848436,
+    "teacher_seconds": 24.060853919014335,
+    "fit_seconds": 6.295285888016224,
+    "first_batch_seconds": 7.342048112303019,
+    "knn_query_seconds": 1.6918740926096134,
+    "warm_batches": [
+      [
+        1,
+        0.9764778316020966
+      ],
+      [
+        32,
+        1.0151728577911854
+      ],
+      [
+        128,
+        1.0151728577911854
+      ],
+      [
+        512,
+        1.0325239039957523
+      ],
+      [
+        1024,
+        1.0523286573588848
+      ],
+      [
+        2048,
+        1.0947246104478836
+      ],
+      [
+        4096,
+        1.339393001049757
+      ],
+      [
+        6144,
+        1.5811253488063812
+      ],
+      [
+        8191,
+        1.8320797272026539
+      ],
+      [
+        8192,
+        1.8330716416239738
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "84c1dd02fce386928ee60f9312db9fa9149e0da6e60aea5efad406c5ac9ab9d9",
+    "inference_sha256": "a68638b39a42d343c4dcdbf56e34d57fd9f6a479735aa8a6e500484ee2b86e23",
+    "knn_sha256": "65341d60869a02061d95b6fb740ee13da56cd3a32600000e4019add5464ac51e",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363671/c72f10ba6b321ba4/runs/d200ac009cbffae3e116/result.json",
+    "search_result_sha256": "448ae9cf74d81a6e99148ce8cdc80c93abe2e393819d25a0481b4d447ec56107"
+  },
+  {
+    "task_id": 363707,
+    "search_seconds": 1697.3929502721876,
+    "teacher_seconds": 24.92144710943103,
+    "fit_seconds": 2.88282011449337,
+    "first_batch_seconds": 7.67651479318738,
+    "knn_query_seconds": 1.7552399705314348,
+    "warm_batches": [
+      [
+        1,
+        0.9855529367923737
+      ],
+      [
+        32,
+        1.0249072574079037
+      ],
+      [
+        128,
+        1.0265250504016876
+      ],
+      [
+        512,
+        1.0385407842695713
+      ],
+      [
+        1024,
+        1.060734298080206
+      ],
+      [
+        2048,
+        1.0944817252457142
+      ],
+      [
+        4096,
+        1.3391899541020393
+      ],
+      [
+        6144,
+        1.5850164145231247
+      ],
+      [
+        8191,
+        1.8284383416175842
+      ],
+      [
+        8192,
+        1.8284383416175842
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "48b6ed43d5a15e10f8373b988d75503e38c789e8d82ee0eb3aaf80d7f8081f78",
+    "inference_sha256": "41febd4525d89611d3dd7ce08b419758fd76f6c14437ff07d68e1f8a96ba0f6d",
+    "knn_sha256": "6b7827bd9bba8b7fbdd3f192030c32c85b993a16522ebbcabd24b18b3a734b94",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363707/3afc3cadb87788bb/runs/1a0217c69531f8d09c5a/result.json",
+    "search_result_sha256": "8a4ebad5ab59aca01d7390d0322bf4dee07cc863d58fe4c08b9671ff8a081fc8"
+  },
+  {
+    "task_id": 363626,
+    "search_seconds": 1987.3710189964622,
+    "teacher_seconds": 22.34886143542826,
+    "fit_seconds": 2.9243710227310658,
+    "first_batch_seconds": 8.03652774170041,
+    "knn_query_seconds": 1.8539764647600505,
+    "warm_batches": [
+      [
+        1,
+        1.0059862360358238
+      ],
+      [
+        32,
+        1.0397234484553337
+      ],
+      [
+        128,
+        1.0423022024333477
+      ],
+      [
+        512,
+        1.0611334443092346
+      ],
+      [
+        1024,
+        1.0879607535898685
+      ],
+      [
+        2048,
+        1.1377214379608631
+      ],
+      [
+        4096,
+        1.3996294103562832
+      ],
+      [
+        6144,
+        1.6598737835884094
+      ],
+      [
+        8191,
+        1.9181941226124763
+      ],
+      [
+        8192,
+        1.9264453072100878
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "dddf6b3a15efd9c001ffa1f8153a7d6ee9a311edff1d1d3623a0b448bc8fddcd",
+    "inference_sha256": "bc88a4ffe00848457ebcdf30adeb71971a521a3571c57bc7ae97dde154a81490",
+    "knn_sha256": "4294b7a1ab2bab56c9f8826cfac6b05045229335a3f890c5fcc928fed7a78ca8",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363626/c01a41d07e0a9b5f/runs/39cbc34b363cd3e3b9b5/result.json",
+    "search_result_sha256": "9f58f40ff6bbc84143b4629cbc81c957c1ad625561f04df0a7e2ffa1d3a5567b"
+  },
+  {
+    "task_id": 363682,
+    "search_seconds": 1666.5222980752587,
+    "teacher_seconds": 22.88889598660171,
+    "fit_seconds": 2.870997205376625,
+    "first_batch_seconds": 7.628282230347395,
+    "knn_query_seconds": 1.765124492699326,
+    "warm_batches": [
+      [
+        1,
+        0.9987560547888279
+      ],
+      [
+        32,
+        1.0419024527072906
+      ],
+      [
+        128,
+        1.0419024527072906
+      ],
+      [
+        512,
+        1.0571615621447563
+      ],
+      [
+        1024,
+        1.0817493870854378
+      ],
+      [
+        2048,
+        1.1260985620319843
+      ],
+      [
+        4096,
+        1.3882570937275887
+      ],
+      [
+        6144,
+        1.6464951261878014
+      ],
+      [
+        8191,
+        1.8974869288504124
+      ],
+      [
+        8192,
+        1.9009019136428833
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "2cc852c7d662d6d89a9c5f2093bd4e1918f794bbd2f58c21cc76fa1013b27230",
+    "inference_sha256": "b5585724c7491e3d6f23eb1d1d215a664a6dbd103ba63b4e1cafca4adcda7bbb",
+    "knn_sha256": "2bb9033211c511a41c622c9334bcfa6b756429a237036d0935dceb47aa3516f6",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363682/a16e680f22573add/runs/965ee8b98a484cc13e9e/result.json",
+    "search_result_sha256": "dd1c9605d30653349c45c499467338407c7691cc6235060a57f7e9ca974f9738"
+  },
+  {
+    "task_id": 363614,
+    "search_seconds": 2201.0207716356963,
+    "teacher_seconds": 24.18013779632747,
+    "fit_seconds": 2.973299115896225,
+    "first_batch_seconds": 8.238763362169266,
+    "knn_query_seconds": 1.86181387349375,
+    "warm_batches": [
+      [
+        1,
+        1.0630901120603085
+      ],
+      [
+        32,
+        1.0998278930783272
+      ],
+      [
+        128,
+        1.105307213962078
+      ],
+      [
+        512,
+        1.128315031528473
+      ],
+      [
+        1024,
+        1.148093156516552
+      ],
+      [
+        2048,
+        1.1995339691638947
+      ],
+      [
+        4096,
+        1.4717790372669697
+      ],
+      [
+        6144,
+        1.7376654520630836
+      ],
+      [
+        8191,
+        2.0044895708560944
+      ],
+      [
+        8192,
+        2.0044895708560944
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "c33a988d7170f5b94361c483ad1ac37ead1b883d5e0c917f50e125e891060bb0",
+    "inference_sha256": "5cd3f34dc6d2aeaddeb1bedb86364474f94b4e0d85619dc8a5c0e377ca683f37",
+    "knn_sha256": "e2c4c4611355522aae2cebe04f7f6fd7dfff45eb74cde71748428dcfee529f3b",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363614/b039326e9e30210a/runs/53bef9302a75a6cfdd41/result.json",
+    "search_result_sha256": "445969103834da19aa912640361ea23f8f735a15eab6ed0dc5d7b78af2aa9878"
+  },
+  {
+    "task_id": 363700,
+    "search_seconds": 1769.1114492677152,
+    "teacher_seconds": 23.06568468362093,
+    "fit_seconds": 2.8517307713627815,
+    "first_batch_seconds": 7.62616778165102,
+    "knn_query_seconds": 1.8154198106738828,
+    "warm_batches": [
+      [
+        1,
+        0.9567262083292007
+      ],
+      [
+        32,
+        0.990743163973093
+      ],
+      [
+        128,
+        0.990743163973093
+      ],
+      [
+        512,
+        1.0069706179201603
+      ],
+      [
+        1024,
+        1.0345451049506664
+      ],
+      [
+        2048,
+        1.0739752985537052
+      ],
+      [
+        4096,
+        1.3369042053818703
+      ],
+      [
+        6144,
+        1.5852426923811436
+      ],
+      [
+        8191,
+        1.8391703069210052
+      ],
+      [
+        8192,
+        1.8403681609779596
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "35ea3332458c1c9311cf1f072603c389c7290492cc2a3e64ffa954c7546770fa",
+    "inference_sha256": "4708ea75b5aab0cc362f85eb5b815071e1c4d362644b8e718d36f2637782b413",
+    "knn_sha256": "4a466e7d4bacafffcc43a7109979b7a5876a332f91ddc5f5f5be765bf4853f9d",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363700/613b1284270e004d/runs/455368c1b311adbae9e3/result.json",
+    "search_result_sha256": "009b68f526e5a09e2ba7028c477610391961e30912067c7e4a5a2c1a12bf9e66"
+  },
+  {
+    "task_id": 363696,
+    "search_seconds": 1886.656372975558,
+    "teacher_seconds": 21.280874652788043,
+    "fit_seconds": 2.9100071862339973,
+    "first_batch_seconds": 8.388750273734331,
+    "knn_query_seconds": 1.7568752337017177,
+    "warm_batches": [
+      [
+        1,
+        0.9949024245142937
+      ],
+      [
+        32,
+        1.0348696149885654
+      ],
+      [
+        128,
+        1.0348696149885654
+      ],
+      [
+        512,
+        1.056685745716095
+      ],
+      [
+        1024,
+        1.0897876732051373
+      ],
+      [
+        2048,
+        1.1389130502939224
+      ],
+      [
+        4096,
+        1.422769706696272
+      ],
+      [
+        6144,
+        1.7035875134170055
+      ],
+      [
+        8191,
+        1.9818071015179157
+      ],
+      [
+        8192,
+        1.9885126538574696
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "28f045566efa794ccb2975731a398f05436e14056c960a5a5ece45c07330a4a7",
+    "inference_sha256": "7cc7268404f4a105c89529e13e66cc84dee8692d8089261cdccaf17c0a7c21b2",
+    "knn_sha256": "1a47650f008b189e3f5c3bf1044d5baf314e655f6871882458102fd3ac8823a2",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363696/c0a0efd38fa64221/runs/0411b5804b21f3a3c9a6/result.json",
+    "search_result_sha256": "069e624ac23598f8b34e298d6ad64d595aadaf672f17608f9e4970f057f0a8e3"
+  },
+  {
+    "task_id": 363684,
+    "search_seconds": 1848.3703407160938,
+    "teacher_seconds": 23.225289603695273,
+    "fit_seconds": 2.879700969904661,
+    "first_batch_seconds": 8.210899539291859,
+    "knn_query_seconds": 1.805824851054909,
+    "warm_batches": [
+      [
+        1,
+        0.9903105795383453
+      ],
+      [
+        32,
+        1.0270005390048027
+      ],
+      [
+        128,
+        1.0270005390048027
+      ],
+      [
+        512,
+        1.0492323972284794
+      ],
+      [
+        1024,
+        1.0752891525626183
+      ],
+      [
+        2048,
+        1.132122203707695
+      ],
+      [
+        4096,
+        1.3998578637838364
+      ],
+      [
+        6144,
+        1.6671664826571941
+      ],
+      [
+        8191,
+        1.9405092410743237
+      ],
+      [
+        8192,
+        1.9405092410743237
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "3372602b6122745e4128baaa438014f1ae7f3b850e67d8fc376561116aa9b116",
+    "inference_sha256": "70591b2412ecdc79a78c1277b7f0e0827805649ef98da31be33380201e316b74",
+    "knn_sha256": "42fba12bab3f2e2acc42691849fe6cb1d3013baa3ecc9d10b77c9e3b636df0df",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363684/7a1bf3b43ae6291a/runs/3d95072929ef81f7c376/result.json",
+    "search_result_sha256": "a603b7adec64bcca6a06b70ed4f202df42811b1d9b2e2dda716f3ce7ccaaa545"
+  },
+  {
+    "task_id": 363674,
+    "search_seconds": 1847.9367867838591,
+    "teacher_seconds": 20.89091982319951,
+    "fit_seconds": 2.8832213804125786,
+    "first_batch_seconds": 8.09965816885233,
+    "knn_query_seconds": 1.7424893825150587,
+    "warm_batches": [
+      [
+        1,
+        0.9622103720903397
+      ],
+      [
+        32,
+        0.9994968920946121
+      ],
+      [
+        128,
+        1.0035359598696232
+      ],
+      [
+        512,
+        1.0239143520593643
+      ],
+      [
+        1024,
+        1.049008321017027
+      ],
+      [
+        2048,
+        1.1088172234594822
+      ],
+      [
+        4096,
+        1.3809257037937641
+      ],
+      [
+        6144,
+        1.6650030389428139
+      ],
+      [
+        8191,
+        1.9293899089097977
+      ],
+      [
+        8192,
+        1.9361418224871159
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "4809c98056ff14ba3bddd8d6cc0e35924a8a4a60e4cebca8630bae794fa68e06",
+    "inference_sha256": "9a5e58ca783f7fcf1b848b5ebc1effb55602b93d28db2c910aec29e4b35b69bf",
+    "knn_sha256": "e037c5b4619481dd9450267552becf1b56e0c3d60c43ec10058dda18be5be6ff",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363674/f6001502374611b1/runs/c4d7ea3b34c55fe46743/result.json",
+    "search_result_sha256": "86ff5c560d2ca07567d58d54d8cd15390f11584a114474989cd2bf6f6432d152"
+  },
+  {
+    "task_id": 363623,
+    "search_seconds": 2594.01433965005,
+    "teacher_seconds": 26.278539042919874,
+    "fit_seconds": 2.862580556422472,
+    "first_batch_seconds": 7.58385231718421,
+    "knn_query_seconds": 1.6868636078443848,
+    "warm_batches": [
+      [
+        1,
+        0.9982896149158478
+      ],
+      [
+        32,
+        1.0303209759294987
+      ],
+      [
+        128,
+        1.0334452874958515
+      ],
+      [
+        512,
+        1.0519079081714153
+      ],
+      [
+        1024,
+        1.0747801139950752
+      ],
+      [
+        2048,
+        1.1256331950426102
+      ],
+      [
+        4096,
+        1.3860299624502659
+      ],
+      [
+        6144,
+        1.6521739438176155
+      ],
+      [
+        8191,
+        1.9039897993206978
+      ],
+      [
+        8192,
+        1.9102071076631546
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "d071e46381b984c58fdf9c995510ba916e65b469b9690d2f096b0f5aece407c6",
+    "inference_sha256": "b46d74d668f2b7acd6ef2fdb7d12947c10e0bc32e1dd5a7dfac4ca1b4ec735aa",
+    "knn_sha256": "ba23fcaceabcc7976995abad56c458581aada6e8901de2b0dfd2053070c51892",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363623/528f0bf44b456852/runs/83e894ae1e39f858076d/result.json",
+    "search_result_sha256": "0d2ec7330562e3b802a790fe0c258fd51bacb251bd587bdbfb95dd6185485e47"
+  },
+  {
+    "task_id": 363619,
+    "search_seconds": 3258.0048945248127,
+    "teacher_seconds": 34.99107598513365,
+    "fit_seconds": 2.868800226598978,
+    "first_batch_seconds": 7.322335097938776,
+    "knn_query_seconds": 1.7609622750401965,
+    "warm_batches": [
+      [
+        1,
+        0.966979619115591
+      ],
+      [
+        32,
+        1.0049555376172066
+      ],
+      [
+        128,
+        1.0077560395002365
+      ],
+      [
+        512,
+        1.0238158255815506
+      ],
+      [
+        1024,
+        1.0449219085276127
+      ],
+      [
+        2048,
+        1.0946864672005177
+      ],
+      [
+        4096,
+        1.3516826927661896
+      ],
+      [
+        6144,
+        1.6033362820744514
+      ],
+      [
+        8191,
+        1.8620795458555222
+      ],
+      [
+        8192,
+        1.8620795458555222
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "0a9ba4ee104d0db5fa5b2620e690b6de47978ed9f6fe02d3fdf03abfeca78d63",
+    "inference_sha256": "fbfd6a253acb46754d54311007089f331f14f5b243003b5d277eb6fb9381ede6",
+    "knn_sha256": "fc9231b513ff8dff31cd25b9e025366e4f062bd27c10b3d49e2f7613145191cd",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363619/5e1ad8f747b240fd/runs/db36c335b38400058d81/result.json",
+    "search_result_sha256": "e8dafeb5c9201be05f7149f931cfe8652ddb461305bfe9133dbb5c9c64d02af1"
+  },
+  {
+    "task_id": 363632,
+    "search_seconds": 2805.468413028866,
+    "teacher_seconds": 34.852304559201,
+    "fit_seconds": 2.8960263915359974,
+    "first_batch_seconds": 7.77831656858325,
+    "knn_query_seconds": 1.8137834845110774,
+    "warm_batches": [
+      [
+        1,
+        0.9683019071817398
+      ],
+      [
+        32,
+        0.9984824620187283
+      ],
+      [
+        128,
+        1.0018977485597134
+      ],
+      [
+        512,
+        1.0174190141260624
+      ],
+      [
+        1024,
+        1.0380807556211948
+      ],
+      [
+        2048,
+        1.0821040123701096
+      ],
+      [
+        4096,
+        1.3303761072456837
+      ],
+      [
+        6144,
+        1.572363294661045
+      ],
+      [
+        8191,
+        1.8193853460252285
+      ],
+      [
+        8192,
+        1.8193853460252285
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "21ce2357cf601cf07c0b2fb4a44b0c128a54c67f32d4b49969b77bf33a19e1ef",
+    "inference_sha256": "8fb3ad6e39d6e1890c0152d40570d975c9f87f0170f3265687bf501804d20579",
+    "knn_sha256": "787360d06a4c22f736a277d566d9c0181285450d6c64ee69cdc07e90929a501e",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363632/9ee3a3fd97968c31/runs/fbb93cf2136c1a4651a3/result.json",
+    "search_result_sha256": "b87d8ce37df4c80fe36ce4267bb04ffd743e959af97cdbddfd5c74d1c199e31a"
+  },
+  {
+    "task_id": 363704,
+    "search_seconds": 3238.3921607024968,
+    "teacher_seconds": 31.74976659938693,
+    "fit_seconds": 3.2593659721314907,
+    "first_batch_seconds": 8.529566951096058,
+    "knn_query_seconds": 1.837213362538023,
+    "warm_batches": [
+      [
+        1,
+        1.01814603805542
+      ],
+      [
+        32,
+        1.0546845123171806
+      ],
+      [
+        128,
+        1.0595716387033463
+      ],
+      [
+        512,
+        1.077846061438322
+      ],
+      [
+        1024,
+        1.115375343710184
+      ],
+      [
+        2048,
+        1.1660991795361042
+      ],
+      [
+        4096,
+        1.4519044794142246
+      ],
+      [
+        6144,
+        1.719548273831606
+      ],
+      [
+        8191,
+        2.0081275701522827
+      ],
+      [
+        8192,
+        2.017974477261305
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "b91ddd5834c7ab8c3939fd45f77590eaeec193d5fc347a553de5d5aa6baafd0a",
+    "inference_sha256": "7852b48f6f010cc435004a77e85a547d7cd50ae29d48e00840cb3cd2a567b66b",
+    "knn_sha256": "3d32598fb9aa9e5022c98296dd57b0d3332e127d908fd4144835a6b4b7fb5e54",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363704/73519a89c8ff071c/runs/20ebf0ccbd4c1aa442de/result.json",
+    "search_result_sha256": "d80a4fa9f4312620710377b56c432a2abc1f3a7a580322d14e69c7f27d1420ce"
+  },
+  {
+    "task_id": 363711,
+    "search_seconds": 3446.813591387123,
+    "teacher_seconds": 27.90027305111289,
+    "fit_seconds": 3.236556760966778,
+    "first_batch_seconds": 11.2032725289464,
+    "knn_query_seconds": 2.2664035552491746,
+    "warm_batches": [
+      [
+        1,
+        1.2106682769954205
+      ],
+      [
+        32,
+        1.249418307095766
+      ],
+      [
+        128,
+        1.2590327598154545
+      ],
+      [
+        512,
+        1.3029814884066582
+      ],
+      [
+        1024,
+        1.3503778390586376
+      ],
+      [
+        2048,
+        1.453557450324297
+      ],
+      [
+        4096,
+        1.7948085330426693
+      ],
+      [
+        6144,
+        2.202267073094845
+      ],
+      [
+        8191,
+        2.8000270947813988
+      ],
+      [
+        8192,
+        2.83451147377491
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "72d8b9c0c7de56485c75c97a6fea1cd4918b834ab3e500084d16e67f28ef4d33",
+    "inference_sha256": "f6849a98b2b693a70114a03e927b32ca6837d9e50b8073505457822261661e83",
+    "knn_sha256": "99060c4044bd5056e0b260e19f83bb8717063281c7546ff5353d00bb4a49050d",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363711/b414507fa3dd6d03/runs/abf410e9b12273bfd33e/result.json",
+    "search_result_sha256": "269305a3c586fc4643cdf140a97eb1f3af6c85fe5d3001769e7698bd035ec9ea"
+  },
+  {
+    "task_id": 363702,
+    "search_seconds": 5334.579181101173,
+    "teacher_seconds": 37.9266133569181,
+    "fit_seconds": 3.0593651309609413,
+    "first_batch_seconds": 9.749945685267448,
+    "knn_query_seconds": 2.0719505587621825,
+    "warm_batches": [
+      [
+        1,
+        1.0670877881348133
+      ],
+      [
+        32,
+        1.1047219336032867
+      ],
+      [
+        128,
+        1.1047219336032867
+      ],
+      [
+        512,
+        1.1419870108366013
+      ],
+      [
+        1024,
+        1.190889172255993
+      ],
+      [
+        2048,
+        1.2595630586147308
+      ],
+      [
+        4096,
+        1.5825757756829262
+      ],
+      [
+        6144,
+        1.8925497084856033
+      ],
+      [
+        8191,
+        2.2001003958284855
+      ],
+      [
+        8192,
+        2.207988001406193
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "ece0aa6650070d0edd46fd15b0a1d029987a7ba90c33da8eff81c7bc7cbd18d9",
+    "inference_sha256": "cbf9aa553f4af6c233af0c7c9f2c4fed0b2140d845f1b23bfb923817d3cfefd2",
+    "knn_sha256": "2bdc8deb1035a1099daeb48d0e51315068fa6a6961444ad10bdd8e30e0567787",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363702/2e34d4b219ca4d3e/runs/a3b0a6cfe3b37870303a/result.json",
+    "search_result_sha256": "724c35241968fdf27ec3462ddc08c23c64cfdbe7ffee039913cb6d990c885cd9"
+  },
+  {
+    "task_id": 363691,
+    "search_seconds": 4432.465326188132,
+    "teacher_seconds": 36.1189623568207,
+    "fit_seconds": 2.8959037885069847,
+    "first_batch_seconds": 7.8831149861216545,
+    "knn_query_seconds": 1.7603542732395,
+    "warm_batches": [
+      [
+        1,
+        0.9921403862535954
+      ],
+      [
+        32,
+        1.0187061540782452
+      ],
+      [
+        128,
+        1.0202144905924797
+      ],
+      [
+        512,
+        1.0408004224300385
+      ],
+      [
+        1024,
+        1.064752884209156
+      ],
+      [
+        2048,
+        1.1191638931632042
+      ],
+      [
+        4096,
+        1.3705072291195393
+      ],
+      [
+        6144,
+        1.6188535951077938
+      ],
+      [
+        8191,
+        1.874568559229374
+      ],
+      [
+        8192,
+        1.8769369684159756
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "1a8c2c64c600364be1a68289930c3d88bce3f333a06208715eeed16954029632",
+    "inference_sha256": "4ea4ec50e99e639afb6adbed2bf0081f92acf04477f5d83ff79f218bae5ab25b",
+    "knn_sha256": "10459df1048eac25601b7cb1c851be90fba583c3c3728cc64d13f8e412be63dc",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363691/5abc5b09c0e2c3ca/runs/8e5ef5c9295a0da41ca5/result.json",
+    "search_result_sha256": "0c9e74224e3b701ca0a36d9a476d735934532f1dd847da2d1cb3f08c39badddb"
+  },
+  {
+    "task_id": 363712,
+    "search_seconds": 2960.4843960683793,
+    "teacher_seconds": 34.6723562721163,
+    "fit_seconds": 2.882231328636408,
+    "first_batch_seconds": 7.821285173296928,
+    "knn_query_seconds": 1.761012493958318,
+    "warm_batches": [
+      [
+        1,
+        0.9508457221090794
+      ],
+      [
+        32,
+        0.9926761351525784
+      ],
+      [
+        128,
+        0.9926761351525784
+      ],
+      [
+        512,
+        1.0040303580462933
+      ],
+      [
+        1024,
+        1.0290536768734455
+      ],
+      [
+        2048,
+        1.0746174715459347
+      ],
+      [
+        4096,
+        1.3351434208452702
+      ],
+      [
+        6144,
+        1.5865494832396507
+      ],
+      [
+        8191,
+        1.8373082727193832
+      ],
+      [
+        8192,
+        1.8450263999402523
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "e743411c472abfb0fc5a3327903eb9a768572ceaf45db779a55496decd0bd1af",
+    "inference_sha256": "205f4ddac605e5fe0bdf408ef9e75a44eb86fd9933bf6b796b9fb6c81a5cecb2",
+    "knn_sha256": "1f08e34fa86b8d09eeb5b5df80bc64b8527abbfc91b90237833993f758a5acd6",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363712/dae603671265073a/runs/b1352312042f86ef2064/result.json",
+    "search_result_sha256": "eb3fb4d3a5ace3384ea160893834bc672151c7e57608c0f743f90598136d1b52"
+  },
+  {
+    "task_id": 363679,
+    "search_seconds": 4675.169528145343,
+    "teacher_seconds": 41.968438629060984,
+    "fit_seconds": 2.8983702287077904,
+    "first_batch_seconds": 7.60783464089036,
+    "knn_query_seconds": 1.817193638169556,
+    "warm_batches": [
+      [
+        1,
+        0.9699445329606533
+      ],
+      [
+        32,
+        1.0019116662442684
+      ],
+      [
+        128,
+        1.0052083767950535
+      ],
+      [
+        512,
+        1.0268515087664127
+      ],
+      [
+        1024,
+        1.0473845042288303
+      ],
+      [
+        2048,
+        1.088417824357748
+      ],
+      [
+        4096,
+        1.347093366086483
+      ],
+      [
+        6144,
+        1.593907929956913
+      ],
+      [
+        8191,
+        1.8434154093265533
+      ],
+      [
+        8192,
+        1.8443650230765343
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "b0e938fbcbc567190fd342027cba96ce2e346753065abb24b9dada075315799e",
+    "inference_sha256": "b9487b80101f52d1d0b280edcfd6deb9ff5146078324b989539e15acf2f9224c",
+    "knn_sha256": "57ef86189a9d85eab8f3bf8bfd480950e4e0e55a5943c1ca2ba7eb61786ab38c",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363679/207f3cee8e9d8ecf/runs/92082e77ff478bf9e281/result.json",
+    "search_result_sha256": "04b4454d62d0e33c321d9291537cd4e783382ee4ec6b6045d5f183b386ff219d"
+  },
+  {
+    "task_id": 363676,
+    "search_seconds": 2955.1756774559617,
+    "teacher_seconds": 29.650981096550822,
+    "fit_seconds": 2.8414653688669205,
+    "first_batch_seconds": 8.23855695873499,
+    "knn_query_seconds": 1.8017551460603283,
+    "warm_batches": [
+      [
+        1,
+        1.0076453164219856
+      ],
+      [
+        32,
+        1.0421660467982292
+      ],
+      [
+        128,
+        1.0475840605795383
+      ],
+      [
+        512,
+        1.0659398473799229
+      ],
+      [
+        1024,
+        1.0936879515647888
+      ],
+      [
+        2048,
+        1.1446139737963676
+      ],
+      [
+        4096,
+        1.4263635650277138
+      ],
+      [
+        6144,
+        1.701863568276167
+      ],
+      [
+        8191,
+        1.97193206474185
+      ],
+      [
+        8192,
+        1.9770253021270037
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "c3603594c9030e33b11b4b758a0ec3fbf4497b0ca1590dc43f0d8ca0c7e2aec0",
+    "inference_sha256": "a0e81e2ede4ab4e00f9b0fce1b7099e0eeb0adbad88c4ae2da8e213e7260c933",
+    "knn_sha256": "3ee36faab2db0ee4923748ea7656846a75f97cf68430bc40b2bd0f178762ab80",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363676/bf841c8eac6a56da/runs/9a024e85c4abcbcac773/result.json",
+    "search_result_sha256": "1e1ff2cb9ada80269647172299a8605ea3563bb6f89251372531321439ca7b22"
+  },
+  {
+    "task_id": 363613,
+    "search_seconds": 6942.912275023758,
+    "teacher_seconds": 75.07689746841788,
+    "fit_seconds": 2.8271227292716503,
+    "first_batch_seconds": 7.461572978645563,
+    "knn_query_seconds": 1.6912508122622967,
+    "warm_batches": [
+      [
+        1,
+        0.9883943907916546
+      ],
+      [
+        32,
+        1.01790651679039
+      ],
+      [
+        128,
+        1.0244946591556072
+      ],
+      [
+        512,
+        1.0401463955640793
+      ],
+      [
+        1024,
+        1.0588530115783215
+      ],
+      [
+        2048,
+        1.0978653393685818
+      ],
+      [
+        4096,
+        1.3509425520896912
+      ],
+      [
+        6144,
+        1.5955102145671844
+      ],
+      [
+        8191,
+        1.8409604132175446
+      ],
+      [
+        8192,
+        1.8470318987965584
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "2e1e9ef1986aba40745f4129b6ed39b81895ee2887de97fb23292c37d680fdf6",
+    "inference_sha256": "d25e264ba46ec4b23a6a4b0f1c510951359442c274c9b35e5d2623871be16c30",
+    "knn_sha256": "0dc6dedf45a0c2f4c1df74edcb61c2ff6d82fbcbcddf8e81b0a68cd4d69757dc",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363613/f0ca78b251f8953f/runs/e157cbf70d000b4e04fa/result.json",
+    "search_result_sha256": "56aafa2bf2103e0b886031b79692137628dae6dc5d611b945c42cf013ecfdb45"
+  },
+  {
+    "task_id": 363681,
+    "search_seconds": 4970.7939362078905,
+    "teacher_seconds": 35.667536625638604,
+    "fit_seconds": 2.979455504566431,
+    "first_batch_seconds": 8.344356555491686,
+    "knn_query_seconds": 1.929251304070931,
+    "warm_batches": [
+      [
+        1,
+        1.070044819265604
+      ],
+      [
+        32,
+        1.0973085388541222
+      ],
+      [
+        128,
+        1.105631060898304
+      ],
+      [
+        512,
+        1.1344600059092045
+      ],
+      [
+        1024,
+        1.165237843990326
+      ],
+      [
+        2048,
+        1.2257331423461437
+      ],
+      [
+        4096,
+        1.5099526084959507
+      ],
+      [
+        6144,
+        1.797006856650114
+      ],
+      [
+        8191,
+        2.082239307463169
+      ],
+      [
+        8192,
+        2.0877531692385674
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "f739c562b7e2ff92586376b6b835b4ea89cc724fb10514e7ce70b27001473d6c",
+    "inference_sha256": "399441cb2e40734f3e54aee603536c165ebdedeb513cc02027c800df3dd50049",
+    "knn_sha256": "2c5bd0df5153e88e3fa13794939ae03e5d8f6221269ea25082696d13b15b4bdf",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363681/e10330871baf5274/runs/49f2f8b491b6ca487246/result.json",
+    "search_result_sha256": "6a5a2b7f77d1eaec94972f0323080963fcb1e0442b604513efc72dbe9fb37eab"
+  },
+  {
+    "task_id": 363694,
+    "search_seconds": 3766.2520894892514,
+    "teacher_seconds": 34.509929701685905,
+    "fit_seconds": 2.849903605878353,
+    "first_batch_seconds": 9.796328525990248,
+    "knn_query_seconds": 1.7879589385201418,
+    "warm_batches": [
+      [
+        1,
+        0.9957612790167332
+      ],
+      [
+        32,
+        1.0284964740276337
+      ],
+      [
+        128,
+        1.0319402404129505
+      ],
+      [
+        512,
+        1.0590279586613178
+      ],
+      [
+        1024,
+        1.1065596900880337
+      ],
+      [
+        2048,
+        1.1718012392520905
+      ],
+      [
+        4096,
+        1.4740639254450798
+      ],
+      [
+        6144,
+        1.773101780563593
+      ],
+      [
+        8191,
+        2.129867486655712
+      ],
+      [
+        8192,
+        2.1307029258459806
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "26f44e8d2584072a3c739c70148c2e7b7b278db74c63c4f690f157055b661630",
+    "inference_sha256": "7ac5b1488677f143656009538023228c3e5e62f838e62c3d46cf532aded6f32f",
+    "knn_sha256": "4eb40246837a956a422e5138a8a1290896bd70e97178c7f4053bd0fa0fcdd8fd",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363694/b882c3347c77cf20/runs/edb75f92e67fcafbde04/result.json",
+    "search_result_sha256": "5bb44a7a9aee66e23bc1613e1cb1acc82fe7d92379f3ec0a7ba2e8f969c040a3"
+  },
+  {
+    "task_id": 363618,
+    "search_seconds": 8217.531598554924,
+    "teacher_seconds": 96.17297651059926,
+    "fit_seconds": 2.919333003461361,
+    "first_batch_seconds": 7.725513689219952,
+    "knn_query_seconds": 1.8960735685832333,
+    "warm_batches": [
+      [
+        1,
+        1.0294917784631252
+      ],
+      [
+        32,
+        1.0706491470336914
+      ],
+      [
+        128,
+        1.0744880512356758
+      ],
+      [
+        512,
+        1.0860001109540462
+      ],
+      [
+        1024,
+        1.1127872355282307
+      ],
+      [
+        2048,
+        1.1599037945270538
+      ],
+      [
+        4096,
+        1.4235217906534672
+      ],
+      [
+        6144,
+        1.6883460134267807
+      ],
+      [
+        8191,
+        1.9502455294132233
+      ],
+      [
+        8192,
+        1.9520101696252823
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "674e9322251d4cb520175af4140e3859bb9b63401e8bb3406fba6aad6bbe6511",
+    "inference_sha256": "616fb89ce282ff29932f09bfd17ccd3232ed667541af506bdd70eda7226811d4",
+    "knn_sha256": "ea57d963c0f5095e4afe26f36043311beb0226f7714e97d25167acde94fd1d71",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363618/3657e44afc6f3ec9/runs/b1395cf3ecd0ac5bdafd/result.json",
+    "search_result_sha256": "f28edd74f3f8728e7bbbf176e11e0ab15804a4afc9fa35b75390c111399b02c5"
+  },
+  {
+    "task_id": 363706,
+    "search_seconds": 5230.015678852797,
+    "teacher_seconds": 45.20194724574685,
+    "fit_seconds": 2.9469345323741436,
+    "first_batch_seconds": 10.902923308312893,
+    "knn_query_seconds": 1.7700226437938336,
+    "warm_batches": [
+      [
+        1,
+        0.9731948152184486
+      ],
+      [
+        32,
+        0.9979331791400909
+      ],
+      [
+        128,
+        1.007781133055687
+      ],
+      [
+        512,
+        1.0450715869665146
+      ],
+      [
+        1024,
+        1.086941011250019
+      ],
+      [
+        2048,
+        1.1804187782108784
+      ],
+      [
+        4096,
+        1.5164313577115536
+      ],
+      [
+        6144,
+        2.0709182135760784
+      ],
+      [
+        8191,
+        2.663172822445631
+      ],
+      [
+        8192,
+        2.6875765342265368
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "cbc819e8d5c728e7514babb7afc9ee461252308bab328f67c812d509bde6e74e",
+    "inference_sha256": "888f3b86bfb4b6a9cd59a00c8e9d86f092afdf350d2d5805e05862f4b337b3f9",
+    "knn_sha256": "d9793298297c161a2c9ec23515298a08b9f39eb3caf299c730517b24bd955766",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363706/7093e92a7d050e41/runs/3bb5f9ac87b2f22140cc/result.json",
+    "search_result_sha256": "bdaeb22ed151427b0e1959659a51b25923ca1bc2e7f91d376f1ad55f13a9e48b"
+  },
+  {
+    "task_id": 363689,
+    "search_seconds": 6126.344982294366,
+    "teacher_seconds": 51.26882556639612,
+    "fit_seconds": 3.2267107516527176,
+    "first_batch_seconds": 10.140074081718922,
+    "knn_query_seconds": 2.240672263757436,
+    "warm_batches": [
+      [
+        1,
+        1.1606972105801105
+      ],
+      [
+        32,
+        1.196776781231165
+      ],
+      [
+        128,
+        1.20587557554245
+      ],
+      [
+        512,
+        1.2450115196406841
+      ],
+      [
+        1024,
+        1.2954429313540459
+      ],
+      [
+        2048,
+        1.3828231766819954
+      ],
+      [
+        4096,
+        1.7212774865329266
+      ],
+      [
+        6144,
+        2.136366378515959
+      ],
+      [
+        8191,
+        2.710315950214863
+      ],
+      [
+        8192,
+        2.710315950214863
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "9f4d944ba1493990b065ee195dfefe25d8acca2f54b03ff6f7b1bec67821c555",
+    "inference_sha256": "0ee5a27af0c82450db6715a895976a324575178d14eedeaeb2972f045505a299",
+    "knn_sha256": "62b1a8803ab72d600fc435b8ebcb816493c7bf439c7fde6b34339454310b0d01",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363689/93acc1600fa722a0/runs/1822ea9a7de3a824f53a/result.json",
+    "search_result_sha256": "709d1b045c82bfd9a7cbdc7d64714594ba3b355274105806c01b5511e870f4fb"
+  },
+  {
+    "task_id": 363627,
+    "search_seconds": 7757.251993715763,
+    "teacher_seconds": 62.55311977118254,
+    "fit_seconds": 2.897214312106371,
+    "first_batch_seconds": 8.225014720112085,
+    "knn_query_seconds": 1.7450856788200326,
+    "warm_batches": [
+      [
+        1,
+        1.0136502832174301
+      ],
+      [
+        32,
+        1.042292159050703
+      ],
+      [
+        128,
+        1.0461917407810688
+      ],
+      [
+        512,
+        1.0680668391287327
+      ],
+      [
+        1024,
+        1.0893167406320572
+      ],
+      [
+        2048,
+        1.1427344419062138
+      ],
+      [
+        4096,
+        1.4150545857846737
+      ],
+      [
+        6144,
+        1.6723399609327316
+      ],
+      [
+        8191,
+        1.9419934190809727
+      ],
+      [
+        8192,
+        1.9496234022080898
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "c99b10c488fc6a5cad84f8b1e57f03aa5e5b7e6ef0fa9dee35018588db8f1762",
+    "inference_sha256": "12cf8fa665d658379cd6443bcd5b1fda7dec8ca76b16443c97d1c833b5f68f0e",
+    "knn_sha256": "3274b5285b981d151d502a7c06fa26ccb7430a0abe4f811212f8d2fe65e1aa8c",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363627/75e0f01239a5d28d/runs/070254b8f9adac26f288/result.json",
+    "search_result_sha256": "c26a2e4d1dba40977352d4b99f603e8dc2891e8051a8fe01b79f62959ecb8e82"
+  },
+  {
+    "task_id": 363624,
+    "search_seconds": 5332.641813077033,
+    "teacher_seconds": 48.059174086898565,
+    "fit_seconds": 2.9053895361721516,
+    "first_batch_seconds": 9.877000272274017,
+    "knn_query_seconds": 1.9762830258636126,
+    "warm_batches": [
+      [
+        1,
+        0.995340634137392
+      ],
+      [
+        32,
+        1.0302362814545631
+      ],
+      [
+        128,
+        1.0362365134060383
+      ],
+      [
+        512,
+        1.0696111656725407
+      ],
+      [
+        1024,
+        1.1090292260050774
+      ],
+      [
+        2048,
+        1.1871790885925293
+      ],
+      [
+        4096,
+        1.515637543052435
+      ],
+      [
+        6144,
+        1.910384152084589
+      ],
+      [
+        8191,
+        2.4347913190722466
+      ],
+      [
+        8192,
+        2.460446670651436
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "6526025386059bd282245c4639a8b876e3891e6bf245b6bf6c4fcda621f7ae07",
+    "inference_sha256": "ca7692dc5fc17ca88ff4dd61321886ddf0c4d433e0e07b749186f76c176a0975",
+    "knn_sha256": "24d32a8aaabb36a03457a4d82410d7de505d905d1e0ca9d3df7c091fffcba757",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363624/6e7938d6ba33becb/runs/e7250147462ece099e22/result.json",
+    "search_result_sha256": "8723319f29ea4b2fa39288af0a607d182e5ca9bf00f7ee871c341af782645427"
+  },
+  {
+    "task_id": 363699,
+    "search_seconds": 13469.382694877684,
+    "teacher_seconds": 221.7063143644482,
+    "fit_seconds": 2.840428836643696,
+    "first_batch_seconds": 7.730994984507561,
+    "knn_query_seconds": 1.714063387727947,
+    "warm_batches": [
+      [
+        1,
+        1.0057229101657867
+      ],
+      [
+        32,
+        1.0369987823069096
+      ],
+      [
+        128,
+        1.0420192442834377
+      ],
+      [
+        512,
+        1.0561149679124355
+      ],
+      [
+        1024,
+        1.0795235075056553
+      ],
+      [
+        2048,
+        1.1205782853066921
+      ],
+      [
+        4096,
+        1.3794633820652962
+      ],
+      [
+        6144,
+        1.6340543627738953
+      ],
+      [
+        8191,
+        1.8927379176020622
+      ],
+      [
+        8192,
+        1.8966364488005638
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "7524cb4875408c4ee7762a5527dfb5e9fe8c073ccd38587c17ce99dcfb27ea9c",
+    "inference_sha256": "fb869043a8b167567a183eb7f7f4705a22528f6ff682e785f9f038cf48ac70f4",
+    "knn_sha256": "c92473901371d35b9b5bcc729d13c39a88129e5f755d651114a6827dde4b2ec3",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363699/88af3ddc03a88c20/runs/89730c4dba2beeaf1507/result.json",
+    "search_result_sha256": "c738849bba945fe53189e8511203b8009c34220222805c89c54ac90587844d40"
+  },
+  {
+    "task_id": 363673,
+    "search_seconds": 23798.25976204686,
+    "teacher_seconds": 658.8784443195909,
+    "fit_seconds": 2.822333876043558,
+    "first_batch_seconds": 7.388515830039978,
+    "knn_query_seconds": 1.8204087260528468,
+    "warm_batches": [
+      [
+        1,
+        0.9766873344779015
+      ],
+      [
+        32,
+        1.0132012106478214
+      ],
+      [
+        128,
+        1.0132012106478214
+      ],
+      [
+        512,
+        1.0226043835282326
+      ],
+      [
+        1024,
+        1.0454897731542587
+      ],
+      [
+        2048,
+        1.0887234695255756
+      ],
+      [
+        4096,
+        1.3367225266993046
+      ],
+      [
+        6144,
+        1.5869396328926086
+      ],
+      [
+        8191,
+        1.8367421254515648
+      ],
+      [
+        8192,
+        1.8367421254515648
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "08501eac5fdd34bfec97a24339c76cd3a1db903c852d28761b740c92e768301a",
+    "inference_sha256": "613fb14876bab314f71998bc51070b617cc6e9572262323a49f9aa6005f01da7",
+    "knn_sha256": "cdac7f26ec3df1a0673bcd7020026d637aa388e9ad642d7b8ad343ce5111dee2",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363673/b1fada8d47e06648/runs/db3074e5a6b64fbbdc56/result.json",
+    "search_result_sha256": "308a962ca98a88c166ae0d3558b06936ccad60d6d3b811798882be382f56a35e"
+  },
+  {
+    "task_id": 363628,
+    "search_seconds": 24867.383493807167,
+    "teacher_seconds": 529.5695117488503,
+    "fit_seconds": 3.4894901737570763,
+    "first_batch_seconds": 7.761524990200996,
+    "knn_query_seconds": 1.9463456205059109,
+    "warm_batches": [
+      [
+        1,
+        1.0311054363846779
+      ],
+      [
+        32,
+        1.068192970007658
+      ],
+      [
+        128,
+        1.068192970007658
+      ],
+      [
+        512,
+        1.0874039009213448
+      ],
+      [
+        1024,
+        1.1165193505585194
+      ],
+      [
+        2048,
+        1.1676860973238945
+      ],
+      [
+        4096,
+        1.443341325968504
+      ],
+      [
+        6144,
+        1.701245915144682
+      ],
+      [
+        8191,
+        1.9747621640563011
+      ],
+      [
+        8192,
+        1.9772098381072283
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "6206de9b72ddf764fde5d0ba5a6abea470bc37f3be65b9ee8062a1ee745387df",
+    "inference_sha256": "35dabff6b38475d98dc7eff5cdf928c8f7955158be791e2b641eb7793a25bba3",
+    "knn_sha256": "df1f0c066a3d530fc466a0de9a647becf02c4c7ea7a59970574acdf85996d072",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363628/3f11e5e29095f020/runs/64981119ce2e9c4694a9/result.json",
+    "search_result_sha256": "74cff53b9ff309293b515e153baf7993618f867a8674448d3094a306bf6d2e2c"
+  },
+  {
+    "task_id": 363630,
+    "search_seconds": 14398.70316618681,
+    "teacher_seconds": 226.25424365326762,
+    "fit_seconds": 3.0584632642567158,
+    "first_batch_seconds": 8.750526648014784,
+    "knn_query_seconds": 2.012331882084254,
+    "warm_batches": [
+      [
+        1,
+        1.0908640697598457
+      ],
+      [
+        32,
+        1.1279052048921585
+      ],
+      [
+        128,
+        1.1280405782163143
+      ],
+      [
+        512,
+        1.158266942948103
+      ],
+      [
+        1024,
+        1.198872771114111
+      ],
+      [
+        2048,
+        1.2649764157831669
+      ],
+      [
+        4096,
+        1.5597239322960377
+      ],
+      [
+        6144,
+        1.864189513027668
+      ],
+      [
+        8191,
+        2.1539105400443077
+      ],
+      [
+        8192,
+        2.1654307395219803
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "764efc2a5aa62fbd04602f2b95a39381c8f0fe398c4efcbc7a15b18d4f05a084",
+    "inference_sha256": "4c076b9ec084a5fbc54a3dcd6cd0b754ef8b10390cd37d852c5dfdd79b4dc2ec",
+    "knn_sha256": "6340e6288d341d624afb12fdcd41040a801b74bfbf1db46c5de8fc70b50dde4e",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363630/d3059bb264f4fd1b/runs/4fad344ec13dcba047fa/result.json",
+    "search_result_sha256": "3e4fb2ca75ffe3a2040acbeaed6ca5ab13f7a2af2afb73dd4c656fb7d949d578"
+  },
+  {
+    "task_id": 363677,
+    "search_seconds": 43574.4267834574,
+    "teacher_seconds": 184.97383065149188,
+    "fit_seconds": 9.631411254405975,
+    "first_batch_seconds": 21.69985518231988,
+    "knn_query_seconds": 12.973968677620093,
+    "warm_batches": [
+      [
+        1,
+        4.601735096424818
+      ],
+      [
+        32,
+        4.691651374101639
+      ],
+      [
+        128,
+        4.717645518481731
+      ],
+      [
+        512,
+        4.907461196184158
+      ],
+      [
+        1024,
+        5.181498657912016
+      ],
+      [
+        2048,
+        6.54819642752409
+      ],
+      [
+        4096,
+        7.935904249548912
+      ],
+      [
+        6144,
+        9.29673708230257
+      ],
+      [
+        8191,
+        10.808861702680588
+      ],
+      [
+        8192,
+        10.837991464883089
+      ]
+    ],
+    "search_source": "completed measured hiva",
+    "context_sha256": "9f751fcc3c141e51272b88da166fea4f3dd67ef666ebbbd4abadd603d80c1964",
+    "inference_sha256": "04059e18c51bdf0ec794080a9773788253c27631cad0c5258e42e488ad39eae1",
+    "knn_sha256": "737adf9c13105d709ea620a19c57687745a25fe3972036124595b152fab8eacd",
+    "search_result": "artifacts/experiments/pics_hiva_pct1_v100_20261103/data/363677/642830c385af0f6d/runs/96c6c71d7043da668a18/result.json",
+    "search_result_sha256": "e8eb006e867acf5ab9a0af7a3e2457e15d9580d74793605c7be87f3e63cc1e80"
+  },
+  {
+    "task_id": 363620,
+    "search_seconds": 18985.67241496779,
+    "teacher_seconds": 136.44615202769637,
+    "fit_seconds": 5.306612141430378,
+    "first_batch_seconds": 16.963758904486895,
+    "knn_query_seconds": 5.343100358441006,
+    "warm_batches": [
+      [
+        1,
+        1.6680451035499573
+      ],
+      [
+        32,
+        1.7042131423950195
+      ],
+      [
+        128,
+        1.7307856008410454
+      ],
+      [
+        512,
+        1.8192625604569912
+      ],
+      [
+        1024,
+        2.2157497741281986
+      ],
+      [
+        2048,
+        3.6943447664380074
+      ],
+      [
+        4096,
+        4.318464253097773
+      ],
+      [
+        6144,
+        5.541641641408205
+      ],
+      [
+        8191,
+        6.87463328614831
+      ],
+      [
+        8192,
+        7.000218879431486
+      ]
+    ],
+    "search_source": "reused4096_single_batch",
+    "context_sha256": "4327d4d1a398994983e185fffa2d88520fcf8c6b3d365cfaeca652eb618df59f",
+    "inference_sha256": "d67d5b4892d9084aacc3bbdff17035b2ba4dd1b52a3e7c003329b4e9a38025aa",
+    "knn_sha256": "64b57de0e80dc8b58719ee9635d7a656b081371c423ff1b5b66a493cb5990dd8",
+    "search_result": "artifacts/experiments/pics_oof_pct1_first_batch_v100_20261028/data/363620/96e8304fafcf3341/runs/57c84919b2cabdec967f/result.json",
+    "search_result_sha256": "066340594bfd5bdf831618361e63b2031080bc560d6b8b9c92b600da313ff5fe"
+  },
+  {
+    "task_id": 363683,
+    "search_seconds": 30758.465093528852,
+    "teacher_seconds": 278.7849677838385,
+    "fit_seconds": 3.148155216127634,
+    "first_batch_seconds": 17.765176706016064,
+    "knn_query_seconds": 2.379853243153775,
+    "warm_batches": [
+      [
+        1,
+        1.171633180230856
+      ],
+      [
+        32,
+        1.2091232500970364
+      ],
+      [
+        128,
+        1.2229273244738579
+      ],
+      [
+        512,
+        1.284975305199623
+      ],
+      [
+        1024,
+        1.3700951226055622
+      ],
+      [
+        2048,
+        1.6837926842272282
+      ],
+      [
+        4096,
+        2.910501629114151
+      ],
+      [
+        6144,
+        4.217357117682695
+      ],
+      [
+        8191,
+        5.384871460497379
+      ],
+      [
+        8192,
+        5.488713435828686
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "ecf154f7eecfa43a883443c9d6b85356d69bc59af3ba9aeae854ee4d5f342234",
+    "inference_sha256": "5d1685bf4b53abc62bee0333253c460dcad934a7fd789a838e77f60d37124acd",
+    "knn_sha256": "a800b099e227a9b636912a065a3fa25579ae16019fe4e059ba9e893df34c66fb",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363683/9d423f5a26ad094b/runs/584f03048ec1b2cb4621/result.json",
+    "search_result_sha256": "fe5cdf2371a769a223437e9a1156912a41d53dc153f7ec0e00b4139e13c323cc"
+  },
+  {
+    "task_id": 363616,
+    "search_seconds": 32538.782383568585,
+    "teacher_seconds": 369.4566911794245,
+    "fit_seconds": 6.156245779246092,
+    "first_batch_seconds": 15.98838161304593,
+    "knn_query_seconds": 2.0587647827342153,
+    "warm_batches": [
+      [
+        1,
+        1.043282549828291
+      ],
+      [
+        32,
+        1.065839197486639
+      ],
+      [
+        128,
+        1.0842629969120026
+      ],
+      [
+        512,
+        1.1416276209056377
+      ],
+      [
+        1024,
+        1.2135262191295624
+      ],
+      [
+        2048,
+        1.413988847285509
+      ],
+      [
+        4096,
+        2.4448930583894253
+      ],
+      [
+        6144,
+        3.57486230134964
+      ],
+      [
+        8191,
+        4.61930575966835
+      ],
+      [
+        8192,
+        4.677995413541794
+      ]
+    ],
+    "search_source": "measured8192",
+    "context_sha256": "669b60156916529a43f0993410cab0f56701cb62b63cb1a26901f938e17ff318",
+    "inference_sha256": "bc325966c74ac5d9cd2defec432f616d231e77b70ef2fc3023a75e04623d77df",
+    "knn_sha256": "a9ea0db9fb0841b9ae46642088b0d472b28ed372de2470ea3bd1bf2803b34495",
+    "search_result": "artifacts/experiments/pics_oof_pct1_search8192_v100_20261030/data/363616/7e923575722b11d9/runs/9d98202067a27f69aeda/result.json",
+    "search_result_sha256": "5497dfeb4682ca321335d63606e067b5d33a22b8782e95a9df946203724a2741"
+  }
+]

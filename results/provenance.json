@@ -1,0 +1,20 @@
+{
+  "manuscript_evidence_sha256": {
+    "main_comparison_oof_icd_20261026/paired_observations.csv": "6028f126235f1ac4175df3f0e4099d3d61dd43680947b3382c856bbb0e290465",
+    "main_comparison_oof_icd_20261026/per_dataset_means.csv": "64e7970802e46236c739b198f6da16a74fea5c5812b160723323a38d4c87b626",
+    "tabdpt_eval8_20261116/paired_auc.csv": "69827bc64c8f3199ca94eb6c047ffe033209b803cf1d5b934f325ed6eebfb740",
+    "tabdpt_eval8_20261116/paired_deltas.csv": "160dfed5b96af302a5f1a8c02edf49d20f69d102cbbdaff4476ec0f9a9cccd4a",
+    "tabdpt_t8_s2_e8_20261124/paired_results.csv": "3cda37685bee5c24f596b0f736b03bffd7a174788d93982238b8c864f339003e",
+    "oof_audit_20261104/amortization_measured/parameters.json": "c0664e5d74b0e5b5ddca93a5ab14126a98f0662255b82e3d11856c9975e4ba75",
+    "oof_audit_20261104/amortization_measured/heldout_validation.json": "524d5649cee81519153ef5763c2b19ac4e98509b71075c94c8dbc48defd4832c",
+    "runtime_with_teacher_oof_20261126/teacher_times.json": "7b5dcd82691dc92fdd4f56f3ade72fb2ce3600c8e834eebfc56e47a1021c681e",
+    "runtime_with_teacher_oof_20261126/student_setup_times.json": "6d08e80ec5b2a78d9010c82c8f1cf30c91607f5d9a1e9ce60747ce7bb43289df"
+  },
+  "observations": {
+    "classification": 1254,
+    "transfer": 1824,
+    "runtime_datasets": 38,
+    "memory_pairs": 38
+  },
+  "scope": "Audited held-out measurements. Full-context duplicates collapsed; TabDPT rows updated by the matched 8/2/8 campaign. Runtime is projected from measured V100 timings."
+}
